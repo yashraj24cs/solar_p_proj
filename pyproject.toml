@@ -1,0 +1,19 @@
+[project]
+name = "solar-panel-feature"
+version = "1.0.0"
+description = "A portable solar-panel learning path with a 3D workbench."
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "fastapi>=0.119,<1",
+    "uvicorn[standard]>=0.35,<1",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.28,<1", "pytest>=8,<10"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
